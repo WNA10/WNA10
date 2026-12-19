@@ -45,6 +45,24 @@ Currently focused on:
 ![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-152F56?style=for-the-badge)
 
 ---
+## 🚀 Featured Projects
+
+### 🛡️ [KQL Security Investigations](https://github.com/WNA10/KQL-Security-Investigations)
+
+Hands-on cybersecurity investigations using simulated security events, focusing on threat detection, incident triage and evidence-based decision-making.
+
+- 🔍 Suspicious File Download Using Curl
+- 🔐 Suspicious Authentication Analysis
+- 🌐 AWS WAF File Upload Investigation
+
+![KQL](https://img.shields.io/badge/KQL-512BD4?style=flat-square)
+![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square)
+![Defender](https://img.shields.io/badge/Defender_XDR-005BA1?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS_WAF-FF9900?style=flat-square)
+
+[📂 Explore Project →](https://github.com/WNA10/KQL-Security-Investigations)
+
+---
 
 ## 💼 Professional Experience
 
