@@ -36,13 +36,17 @@ Currently focused on:
 
 ## 🛠️ Security Toolkit
 
+## 🛠️ Security Toolkit
+
 ![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge)
 ![Defender](https://img.shields.io/badge/Defender_XDR-005BA1?style=for-the-badge)
 ![KQL](https://img.shields.io/badge/KQL-512BD4?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/AWS_WAF-FF9900?style=for-the-badge)
 ![Fortinet](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux)
+![Entra](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
 ![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-152F56?style=for-the-badge)
+
+---
 
 ---
 ## 🚀 Featured Projects
